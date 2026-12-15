@@ -26,9 +26,11 @@ We believe good software should make things simpler, work reliably and remain us
 
 ---
 
-### OUR APPROACH
+<div align="center"> 
 
-<table width="100%">
+### OUR APPROACH 
+
+<table width="100%" >
 <tr>
 <td width="50%" align="left" valign="top">
 
@@ -78,6 +80,7 @@ We believe good software should make things simpler, work reliably and remain us
 </td>
 </tr>
 </table>
+</div>
 
 ---
 
